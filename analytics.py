@@ -11,7 +11,7 @@ def by_category(products, category):
     return list(filter(lambda p: p['category'] == category, products))
 
 def names(products):
-    return list(map(lambda p: p['names'], products))
+    return list(map(lambda p: p['name'], products))
 
 def discounted(products, percent):
     return list(map(lambda p: (p['name'], p['price'] * (100 - percent) // 100.)))

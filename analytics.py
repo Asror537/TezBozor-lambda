@@ -14,7 +14,7 @@ def names(products):
     return list(map(lambda p: p['name'], products))
 
 def discounted(products, percent):
-    return list(map(lambda p: (p['name'], p['price'] * (100 - percent) // 100.)))
+    return list(map(lambda p: (p["name"], p["price"] * (100 - percent) // 100), products))
 
 def most_expensive(products):
     return max(products, lambda p: p['price'])

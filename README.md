@@ -29,3 +29,10 @@ python main.py
 9. Low stock: ['Cheese', 'Honey', 'Juice']
 10. Category, then price: ['Bread', 'Milk', 'Cheese', 'Juice', 'Tea', 'Apple', 'Banana', 'Sugar', 'Rice', 'Honey']
 ```
+
+## Bonus (+10 points)
+Added `search(products, text)` in `analytics.py` using `filter` and `lambda` (case-insensitive prefix match on product `name`) and demonstrated it in `main.py`.
+
+```text
+Bonus search ('br'): ['Bread']
+```

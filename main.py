@@ -14,3 +14,5 @@ print("8. Labels:", list(map(lambda p: (p["name"], price_label(p["price"])),
                              products[:4])))
 print("9. Low stock:", names(low_stock(products)))
 print("10. Category, then price:", names(sort_by_category_then_price(products)))
+
+print("Bonus search ('br'):", names(search(products, "br")))

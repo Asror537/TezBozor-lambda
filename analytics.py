@@ -33,3 +33,6 @@ def low_stock(products, limit=10):
 
 def sort_by_category_then_price(products):
     return sorted(products, key=lambda p: (p["category"], p["price"]))  
+
+def search(products, text):
+    return list(filter(lambda p: p["name"].lower().startswith(text.lower()), products))

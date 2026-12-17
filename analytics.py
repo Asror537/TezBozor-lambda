@@ -17,13 +17,13 @@ def discounted(products, percent):
     return list(map(lambda p: (p["name"], p["price"] * (100 - percent) // 100), products))
 
 def most_expensive(products):
-    return max(products, lambda p: p['price'])
+    return max(products, key=lambda p: p["price"])
 
 def cheapest(products):
-    return min(products, lambda p: p['price'])
+    return min(products, key=lambda p: p["price"])
 
 def stock_value(products):
-    return sum(map(lambda p: p['pirce'] * p['stock'], products))
+    return sum(map(lambda p: p["price"] * p["stock"], products))
 
 price_label = lambda price: "cheap" if price < 30000 else "expensive"
 
